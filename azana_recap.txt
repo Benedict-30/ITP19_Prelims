@@ -1,0 +1,1 @@
+I have learned how git process works and the importance of it. Versioning of your system is important for better system management. As well as it is integrity of the system. I also learn how branvhes works and the components of it.
